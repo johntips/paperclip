@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "Painel",
+    "inbox": "Caixa de entrada",
+    "issues": "Chamados",
+    "routines": "Rotinas",
+    "goals": "Metas",
+    "workspaces": "Espaços de trabalho",
+    "newIssue": "Novo chamado",
+    "org": "Organização",
+    "skills": "Habilidades",
+    "costs": "Custos",
+    "activity": "Atividade",
+    "settings": "Configurações",
+    "work": "Trabalho",
+    "company": "Empresa"
+  },
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "create": "Criar",
+    "add": "Adicionar",
+    "remove": "Remover",
+    "close": "Fechar",
+    "search": "Pesquisar"
+  },
+  "status": {
+    "loading": "Carregando",
+    "error": "Erro",
+    "success": "Sucesso",
+    "pending": "Pendente",
+    "running": "Em execução",
+    "done": "Concluído",
+    "blocked": "Bloqueado",
+    "idle": "Ocioso"
+  },
+  "agent": {
+    "agent": "Agente",
+    "agents": "Agentes",
+    "ceo": "CEO",
+    "engineer": "Engenheiro",
+    "heartbeat": "Heartbeat",
+    "runHeartbeat": "Executar heartbeat",
+    "pause": "Pausar",
+    "resume": "Retomar"
+  },
+  "company": {
+    "company": "Empresa",
+    "companies": "Empresas",
+    "orgChart": "Organograma",
+    "budget": "Orçamento"
+  },
+  "issues": {
+    "issue": "Chamado",
+    "issues": "Chamados",
+    "backlog": "Backlog",
+    "todo": "A fazer",
+    "inProgress": "Em andamento",
+    "inReview": "Em revisão",
+    "done": "Concluído",
+    "blocked": "Bloqueado"
+  },
+  "approval": {
+    "approval": "Aprovação",
+    "approve": "Aprovar",
+    "reject": "Rejeitar",
+    "pendingApproval": "Aguardando aprovação",
+    "awaitingBoardApproval": "Aguardando aprovação do conselho"
+  },
+  "onboarding": {
+    "createFirstCompany": "Crie sua primeira empresa",
+    "createFirstAgent": "Crie seu primeiro agente",
+    "launch": "Iniciar"
+  }
+}

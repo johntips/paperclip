@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "inbox": "Posteingang",
+    "issues": "Aufgaben",
+    "routines": "Routinen",
+    "goals": "Ziele",
+    "workspaces": "Arbeitsbereiche",
+    "newIssue": "Neue Aufgabe",
+    "org": "Organisation",
+    "skills": "Fähigkeiten",
+    "costs": "Kosten",
+    "activity": "Aktivität",
+    "settings": "Einstellungen",
+    "work": "Arbeit",
+    "company": "Unternehmen"
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "add": "Hinzufügen",
+    "remove": "Entfernen",
+    "close": "Schließen",
+    "search": "Suchen"
+  },
+  "status": {
+    "loading": "Wird geladen",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "pending": "Ausstehend",
+    "running": "Läuft",
+    "done": "Erledigt",
+    "blocked": "Blockiert",
+    "idle": "Inaktiv"
+  },
+  "agent": {
+    "agent": "Agent",
+    "agents": "Agenten",
+    "ceo": "CEO",
+    "engineer": "Ingenieur",
+    "heartbeat": "Heartbeat",
+    "runHeartbeat": "Heartbeat ausführen",
+    "pause": "Pausieren",
+    "resume": "Fortsetzen"
+  },
+  "company": {
+    "company": "Unternehmen",
+    "companies": "Unternehmen",
+    "orgChart": "Organigramm",
+    "budget": "Budget"
+  },
+  "issues": {
+    "issue": "Aufgabe",
+    "issues": "Aufgaben",
+    "backlog": "Backlog",
+    "todo": "Zu erledigen",
+    "inProgress": "In Bearbeitung",
+    "inReview": "In Überprüfung",
+    "done": "Erledigt",
+    "blocked": "Blockiert"
+  },
+  "approval": {
+    "approval": "Genehmigung",
+    "approve": "Genehmigen",
+    "reject": "Ablehnen",
+    "pendingApproval": "Genehmigung ausstehend",
+    "awaitingBoardApproval": "Wartet auf Vorstandsgenehmigung"
+  },
+  "onboarding": {
+    "createFirstCompany": "Erstelle dein erstes Unternehmen",
+    "createFirstAgent": "Erstelle deinen ersten Agenten",
+    "launch": "Starten"
+  }
+}

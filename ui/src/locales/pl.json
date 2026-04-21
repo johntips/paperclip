@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "Panel",
+    "inbox": "Skrzynka odbiorcza",
+    "issues": "Zgłoszenia",
+    "routines": "Rutyny",
+    "goals": "Cele",
+    "workspaces": "Przestrzenie robocze",
+    "newIssue": "Nowe zgłoszenie",
+    "org": "Organizacja",
+    "skills": "Umiejętności",
+    "costs": "Koszty",
+    "activity": "Aktywność",
+    "settings": "Ustawienia",
+    "work": "Praca",
+    "company": "Firma"
+  },
+  "common": {
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "create": "Utwórz",
+    "add": "Dodaj",
+    "remove": "Usuń",
+    "close": "Zamknij",
+    "search": "Szukaj"
+  },
+  "status": {
+    "loading": "Ładowanie",
+    "error": "Błąd",
+    "success": "Sukces",
+    "pending": "Oczekujące",
+    "running": "W toku",
+    "done": "Gotowe",
+    "blocked": "Zablokowane",
+    "idle": "Bezczynny"
+  },
+  "agent": {
+    "agent": "Agent",
+    "agents": "Agenci",
+    "ceo": "CEO",
+    "engineer": "Inżynier",
+    "heartbeat": "Heartbeat",
+    "runHeartbeat": "Uruchom heartbeat",
+    "pause": "Wstrzymaj",
+    "resume": "Wznów"
+  },
+  "company": {
+    "company": "Firma",
+    "companies": "Firmy",
+    "orgChart": "Schemat organizacyjny",
+    "budget": "Budżet"
+  },
+  "issues": {
+    "issue": "Zgłoszenie",
+    "issues": "Zgłoszenia",
+    "backlog": "Backlog",
+    "todo": "Do zrobienia",
+    "inProgress": "W trakcie",
+    "inReview": "W przeglądzie",
+    "done": "Gotowe",
+    "blocked": "Zablokowane"
+  },
+  "approval": {
+    "approval": "Zatwierdzenie",
+    "approve": "Zatwierdź",
+    "reject": "Odrzuć",
+    "pendingApproval": "Oczekuje na zatwierdzenie",
+    "awaitingBoardApproval": "Oczekuje na zatwierdzenie zarządu"
+  },
+  "onboarding": {
+    "createFirstCompany": "Utwórz swoją pierwszą firmę",
+    "createFirstAgent": "Utwórz swojego pierwszego agenta",
+    "launch": "Uruchom"
+  }
+}

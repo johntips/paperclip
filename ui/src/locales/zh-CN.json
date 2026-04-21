@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "仪表盘",
+    "inbox": "收件箱",
+    "issues": "工单",
+    "routines": "例行任务",
+    "goals": "目标",
+    "workspaces": "工作区",
+    "newIssue": "新建工单",
+    "org": "组织",
+    "skills": "技能",
+    "costs": "费用",
+    "activity": "动态",
+    "settings": "设置",
+    "work": "工作",
+    "company": "公司"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "create": "创建",
+    "add": "添加",
+    "remove": "移除",
+    "close": "关闭",
+    "search": "搜索"
+  },
+  "status": {
+    "loading": "加载中",
+    "error": "错误",
+    "success": "成功",
+    "pending": "待处理",
+    "running": "运行中",
+    "done": "已完成",
+    "blocked": "已阻塞",
+    "idle": "空闲"
+  },
+  "agent": {
+    "agent": "智能体",
+    "agents": "智能体",
+    "ceo": "CEO",
+    "engineer": "工程师",
+    "heartbeat": "心跳",
+    "runHeartbeat": "执行心跳",
+    "pause": "暂停",
+    "resume": "恢复"
+  },
+  "company": {
+    "company": "公司",
+    "companies": "公司列表",
+    "orgChart": "组织架构图",
+    "budget": "预算"
+  },
+  "issues": {
+    "issue": "工单",
+    "issues": "工单",
+    "backlog": "待办池",
+    "todo": "待处理",
+    "inProgress": "进行中",
+    "inReview": "审核中",
+    "done": "已完成",
+    "blocked": "已阻塞"
+  },
+  "approval": {
+    "approval": "审批",
+    "approve": "批准",
+    "reject": "驳回",
+    "pendingApproval": "等待审批",
+    "awaitingBoardApproval": "等待董事会审批"
+  },
+  "onboarding": {
+    "createFirstCompany": "创建你的第一家公司",
+    "createFirstAgent": "创建你的第一个智能体",
+    "launch": "启动"
+  }
+}

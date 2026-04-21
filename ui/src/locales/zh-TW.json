@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "儀表板",
+    "inbox": "收件匣",
+    "issues": "工單",
+    "routines": "例行任務",
+    "goals": "目標",
+    "workspaces": "工作區",
+    "newIssue": "新建工單",
+    "org": "組織",
+    "skills": "技能",
+    "costs": "費用",
+    "activity": "動態",
+    "settings": "設定",
+    "work": "工作",
+    "company": "公司"
+  },
+  "common": {
+    "save": "儲存",
+    "cancel": "取消",
+    "delete": "刪除",
+    "edit": "編輯",
+    "create": "建立",
+    "add": "新增",
+    "remove": "移除",
+    "close": "關閉",
+    "search": "搜尋"
+  },
+  "status": {
+    "loading": "載入中",
+    "error": "錯誤",
+    "success": "成功",
+    "pending": "待處理",
+    "running": "執行中",
+    "done": "已完成",
+    "blocked": "已封鎖",
+    "idle": "閒置"
+  },
+  "agent": {
+    "agent": "智慧代理",
+    "agents": "智慧代理",
+    "ceo": "CEO",
+    "engineer": "工程師",
+    "heartbeat": "心跳",
+    "runHeartbeat": "執行心跳",
+    "pause": "暫停",
+    "resume": "恢復"
+  },
+  "company": {
+    "company": "公司",
+    "companies": "公司列表",
+    "orgChart": "組織架構圖",
+    "budget": "預算"
+  },
+  "issues": {
+    "issue": "工單",
+    "issues": "工單",
+    "backlog": "待辦池",
+    "todo": "待處理",
+    "inProgress": "進行中",
+    "inReview": "審核中",
+    "done": "已完成",
+    "blocked": "已封鎖"
+  },
+  "approval": {
+    "approval": "審批",
+    "approve": "核准",
+    "reject": "駁回",
+    "pendingApproval": "等待審批",
+    "awaitingBoardApproval": "等待董事會審批"
+  },
+  "onboarding": {
+    "createFirstCompany": "建立你的第一家公司",
+    "createFirstAgent": "建立你的第一個智慧代理",
+    "launch": "啟動"
+  }
+}

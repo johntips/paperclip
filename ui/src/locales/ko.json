@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "대시보드",
+    "inbox": "받은 편지함",
+    "issues": "이슈",
+    "routines": "루틴",
+    "goals": "목표",
+    "workspaces": "워크스페이스",
+    "newIssue": "새 이슈",
+    "org": "조직",
+    "skills": "스킬",
+    "costs": "비용",
+    "activity": "활동",
+    "settings": "설정",
+    "work": "작업",
+    "company": "회사"
+  },
+  "common": {
+    "save": "저장",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "편집",
+    "create": "생성",
+    "add": "추가",
+    "remove": "제거",
+    "close": "닫기",
+    "search": "검색"
+  },
+  "status": {
+    "loading": "로딩 중",
+    "error": "오류",
+    "success": "성공",
+    "pending": "대기 중",
+    "running": "실행 중",
+    "done": "완료",
+    "blocked": "차단됨",
+    "idle": "유휴"
+  },
+  "agent": {
+    "agent": "에이전트",
+    "agents": "에이전트",
+    "ceo": "CEO",
+    "engineer": "엔지니어",
+    "heartbeat": "하트비트",
+    "runHeartbeat": "하트비트 실행",
+    "pause": "일시정지",
+    "resume": "재개"
+  },
+  "company": {
+    "company": "회사",
+    "companies": "회사 목록",
+    "orgChart": "조직도",
+    "budget": "예산"
+  },
+  "issues": {
+    "issue": "이슈",
+    "issues": "이슈",
+    "backlog": "백로그",
+    "todo": "할 일",
+    "inProgress": "진행 중",
+    "inReview": "검토 중",
+    "done": "완료",
+    "blocked": "차단됨"
+  },
+  "approval": {
+    "approval": "승인",
+    "approve": "승인하기",
+    "reject": "거부하기",
+    "pendingApproval": "승인 대기 중",
+    "awaitingBoardApproval": "이사회 승인 대기 중"
+  },
+  "onboarding": {
+    "createFirstCompany": "첫 번째 회사를 만들어 보세요",
+    "createFirstAgent": "첫 번째 에이전트를 만들어 보세요",
+    "launch": "시작"
+  }
+}

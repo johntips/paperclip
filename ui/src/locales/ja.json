@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "ダッシュボード",
+    "inbox": "受信トレイ",
+    "issues": "イシュー",
+    "routines": "ルーティン",
+    "goals": "ゴール",
+    "workspaces": "ワークスペース",
+    "newIssue": "新規イシュー",
+    "org": "組織",
+    "skills": "スキル",
+    "costs": "コスト",
+    "activity": "アクティビティ",
+    "settings": "設定",
+    "work": "ワーク",
+    "company": "会社"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "create": "作成",
+    "add": "追加",
+    "remove": "削除",
+    "close": "閉じる",
+    "search": "検索"
+  },
+  "status": {
+    "loading": "読み込み中",
+    "error": "エラー",
+    "success": "成功",
+    "pending": "保留中",
+    "running": "実行中",
+    "done": "完了",
+    "blocked": "ブロック中",
+    "idle": "待機中"
+  },
+  "agent": {
+    "agent": "エージェント",
+    "agents": "エージェント",
+    "ceo": "CEO",
+    "engineer": "エンジニア",
+    "heartbeat": "ハートビート",
+    "runHeartbeat": "ハートビート実行",
+    "pause": "一時停止",
+    "resume": "再開"
+  },
+  "company": {
+    "company": "会社",
+    "companies": "会社一覧",
+    "orgChart": "組織図",
+    "budget": "予算"
+  },
+  "issues": {
+    "issue": "イシュー",
+    "issues": "イシュー",
+    "backlog": "バックログ",
+    "todo": "未着手",
+    "inProgress": "進行中",
+    "inReview": "レビュー中",
+    "done": "完了",
+    "blocked": "ブロック中"
+  },
+  "approval": {
+    "approval": "承認",
+    "approve": "承認する",
+    "reject": "却下する",
+    "pendingApproval": "承認待ち",
+    "awaitingBoardApproval": "取締役会の承認待ち"
+  },
+  "onboarding": {
+    "createFirstCompany": "最初の会社を作成しましょう",
+    "createFirstAgent": "最初のエージェントを作成しましょう",
+    "launch": "開始"
+  }
+}

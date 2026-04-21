@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "Панель управления",
+    "inbox": "Входящие",
+    "issues": "Задачи",
+    "routines": "Рутины",
+    "goals": "Цели",
+    "workspaces": "Рабочие области",
+    "newIssue": "Новая задача",
+    "org": "Организация",
+    "skills": "Навыки",
+    "costs": "Расходы",
+    "activity": "Активность",
+    "settings": "Настройки",
+    "work": "Работа",
+    "company": "Компания"
+  },
+  "common": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "create": "Создать",
+    "add": "Добавить",
+    "remove": "Убрать",
+    "close": "Закрыть",
+    "search": "Поиск"
+  },
+  "status": {
+    "loading": "Загрузка",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "pending": "Ожидание",
+    "running": "Выполняется",
+    "done": "Готово",
+    "blocked": "Заблокировано",
+    "idle": "Простаивает"
+  },
+  "agent": {
+    "agent": "Агент",
+    "agents": "Агенты",
+    "ceo": "Генеральный директор",
+    "engineer": "Инженер",
+    "heartbeat": "Heartbeat",
+    "runHeartbeat": "Запустить heartbeat",
+    "pause": "Приостановить",
+    "resume": "Возобновить"
+  },
+  "company": {
+    "company": "Компания",
+    "companies": "Компании",
+    "orgChart": "Оргструктура",
+    "budget": "Бюджет"
+  },
+  "issues": {
+    "issue": "Задача",
+    "issues": "Задачи",
+    "backlog": "Бэклог",
+    "todo": "К выполнению",
+    "inProgress": "В работе",
+    "inReview": "На проверке",
+    "done": "Готово",
+    "blocked": "Заблокировано"
+  },
+  "approval": {
+    "approval": "Согласование",
+    "approve": "Одобрить",
+    "reject": "Отклонить",
+    "pendingApproval": "Ожидает согласования",
+    "awaitingBoardApproval": "Ожидает одобрения совета директоров"
+  },
+  "onboarding": {
+    "createFirstCompany": "Создайте свою первую компанию",
+    "createFirstAgent": "Создайте своего первого агента",
+    "launch": "Запуск"
+  }
+}
