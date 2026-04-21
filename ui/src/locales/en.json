@@ -1,0 +1,77 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "inbox": "Inbox",
+    "issues": "Issues",
+    "routines": "Routines",
+    "goals": "Goals",
+    "workspaces": "Workspaces",
+    "newIssue": "New Issue",
+    "org": "Org",
+    "skills": "Skills",
+    "costs": "Costs",
+    "activity": "Activity",
+    "settings": "Settings",
+    "work": "Work",
+    "company": "Company"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "add": "Add",
+    "remove": "Remove",
+    "close": "Close",
+    "search": "Search"
+  },
+  "status": {
+    "loading": "Loading",
+    "error": "Error",
+    "success": "Success",
+    "pending": "Pending",
+    "running": "Running",
+    "done": "Done",
+    "blocked": "Blocked",
+    "idle": "Idle"
+  },
+  "agent": {
+    "agent": "Agent",
+    "agents": "Agents",
+    "ceo": "CEO",
+    "engineer": "Engineer",
+    "heartbeat": "Heartbeat",
+    "runHeartbeat": "Run Heartbeat",
+    "pause": "Pause",
+    "resume": "Resume"
+  },
+  "company": {
+    "company": "Company",
+    "companies": "Companies",
+    "orgChart": "Org Chart",
+    "budget": "Budget"
+  },
+  "issues": {
+    "issue": "Issue",
+    "issues": "Issues",
+    "backlog": "Backlog",
+    "todo": "Todo",
+    "inProgress": "In Progress",
+    "inReview": "In Review",
+    "done": "Done",
+    "blocked": "Blocked"
+  },
+  "approval": {
+    "approval": "Approval",
+    "approve": "Approve",
+    "reject": "Reject",
+    "pendingApproval": "Pending Approval",
+    "awaitingBoardApproval": "Awaiting Board Approval"
+  },
+  "onboarding": {
+    "createFirstCompany": "Create your first company",
+    "createFirstAgent": "Create your first agent",
+    "launch": "Launch"
+  }
+}
