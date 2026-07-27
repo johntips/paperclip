@@ -98,8 +98,9 @@ jobs:
             docker logs "$SMOKE_CONTAINER_NAME" >"$RUNNER_TEMP/docker-onboard-smoke.log" 2>&1 || true
           fi
 
+      # 成功時の report は読まれず trace/video が Actions ストレージ枠 (0.5GB) を食うため、失敗時のみ保存する
       - name: Upload diagnostics
-        if: always()
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.artifact_name }}
@@ -108,7 +109,7 @@ jobs:
             ${{ env.SMOKE_METADATA_FILE }}
             tests/release-smoke/playwright-report/
             tests/release-smoke/test-results/
-          retention-days: 14
+          retention-days: 7
 
       - name: Stop Docker smoke container
         if: always()

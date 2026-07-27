@@ -175,12 +175,13 @@ jobs:
           PAPERCLIP_E2E_SKIP_LLM: "true"
         run: pnpm run test:e2e
 
+      # 成功時の report は読まれず trace/video が Actions ストレージ枠 (0.5GB) を食うため、失敗時のみ保存する
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4
-        if: always()
+        if: failure()
         with:
           name: playwright-report
           path: |
             tests/e2e/playwright-report/
             tests/e2e/test-results/
-          retention-days: 14
+          retention-days: 7
